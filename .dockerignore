@@ -1,0 +1,67 @@
+# Git files
+.git
+.gitignore
+.gitattributes
+
+# Documentation
+README.md
+*.md
+docs/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Test files
+*_test.go
+test/
+tests/
+
+# Temporary files
+tmp/
+temp/
+
+# Build artifacts (we copy these in Dockerfile)
+# Uncomment if you don't want to include build artifacts
+# build/bin/
+# dist/
+
+# Dependencies (will be downloaded in Dockerfile)
+vendor/
+
+# Air (live reload)
+.air.toml
+
+# Local configs
+config.local.*
+
+# Coverage reports
+coverage.txt
+coverage.html
+*.out
+
+# Docker files (already in context)
+docker-compose*.yml
+Dockerfile
+!build/Dockerfile
