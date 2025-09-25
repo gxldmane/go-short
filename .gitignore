@@ -13,12 +13,6 @@
 # Output of the go coverage tool
 *.out
 
-# Dependency directories
-vendor/
-
-# Go workspace file
-go.work
-
 # IDE files
 .vscode/
 .idea/
@@ -39,36 +33,3 @@ Thumbs.db
 .env
 .env.local
 .env.*.local
-
-# Logs
-*.log
-logs/
-
-# Temporary files
-tmp/
-temp/
-
-# Docker
-docker-compose.override.yml
-
-# Database
-*.db
-*.sqlite
-*.sqlite3
-
-# Build artifacts
-build/bin/
-dist/
-
-# Coverage reports
-coverage.txt
-coverage.html
-
-# Air (live reload tool)
-tmp/
-.air.toml
-
-# Local configuration
-config.local.yaml
-config.local.yml
-config.local.json

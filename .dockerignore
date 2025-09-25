@@ -29,10 +29,6 @@ Thumbs.db
 .env.*
 !.env.example
 
-# Logs
-*.log
-logs/
-
 # Test files
 *_test.go
 test/
@@ -41,25 +37,6 @@ tests/
 # Temporary files
 tmp/
 temp/
-
-# Build artifacts (we copy these in Dockerfile)
-# Uncomment if you don't want to include build artifacts
-# build/bin/
-# dist/
-
-# Dependencies (will be downloaded in Dockerfile)
-vendor/
-
-# Air (live reload)
-.air.toml
-
-# Local configs
-config.local.*
-
-# Coverage reports
-coverage.txt
-coverage.html
-*.out
 
 # Docker files (already in context)
 docker-compose*.yml
