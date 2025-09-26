@@ -10,10 +10,10 @@ type ErrorDto struct {
 	Time time.Time
 }
 
-func (e *ErrorDto) ToJson() string {
+func (e *ErrorDto) ToJson() (string, error) {
 	b, err := json.Marshal(e)
 	if err != nil {
-		panic(err)
+		return "", err
 	}
-	return string(b)
+	return string(b), nil
 }

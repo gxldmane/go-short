@@ -17,7 +17,12 @@ func PanicRecovery(logger *slog.Logger) func(http.Handler) http.Handler {
 						Text: "Internal Server Error",
 						Time: time.Now(),
 					}
-					http.Error(w, errorDto.ToJson(), http.StatusInternalServerError)
+					errText, marshalErr := errorDto.ToJson()
+					if marshalErr != nil {
+						http.Error(w, "failed to encode error message", http.StatusInternalServerError)
+						return
+					}
+					http.Error(w, errText, http.StatusInternalServerError)
 				}
 			}()
 			next.ServeHTTP(w, r)
